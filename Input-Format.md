@@ -46,7 +46,7 @@ The first line must contain
 
 `format farm`
 
-The second line specifies the grid size
+The second line specifies the grid size.  The obstacles will be placed 2 grid points apart, with room for the robot to pass between
 
 `nx ny`
 
