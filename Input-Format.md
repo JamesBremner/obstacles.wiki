@@ -59,4 +59,24 @@ format farm
 
 ![image](https://user-images.githubusercontent.com/2046227/206239656-1496856b-91eb-402a-8e1c-9e1637833a0a.png)
 
+# Regularly spaced obstacles in irregular shaped fields
+
+The first line must contain
+
+`format farm`
+
+The remaining lines specify the vertices of a polygon shaped field
+
+`p x y1`
+
+## Example
+
+```
+format farm
+p 0 0
+p 0 50
+p 50 30
+p 50 10
+p 0 0
+```
 
